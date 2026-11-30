@@ -1,6 +1,14 @@
 {
   "ResourceList": [
     {
+      "ResourceName": "PokemonLZA/WildZone1",
+      "Version": 1,
+      "CompressedBytes": 32936916,
+      "DecompressedBytes": 38124408,
+      "URL": "https://github.com/PokemonAutomation/Packages/raw/refs/heads/master/DownloadedResources/PokemonLZA-WildZone1.zip",
+      "SHA256": "b0b433f9e447dd1a44a3ccdaa39b5365186792244845d1a403b04c85bf33392f"
+    },
+    {
       "ResourceName": "Tesseract",
       "Version": 1,
       "CompressedBytes": 101891235,
